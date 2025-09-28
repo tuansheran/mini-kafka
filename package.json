@@ -1,0 +1,16 @@
+{
+  "name": "mini-kafka",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+  "build": "tsc",
+  "start:server": "ts-node src/server.ts",
+  "start:client": "ts-node src/client.ts"
+},
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
